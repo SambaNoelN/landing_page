@@ -1,0 +1,84 @@
+:root {
+  --av-green: #1b8a4b;
+  --av-dark: #146b3a;
+  --av-light: #e8f5ec;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  padding-top: 56px;
+}
+
+.text-av   { color: var(--av-green); }
+.bg-av     { background: var(--av-green); }
+.bg-av-light { background: var(--av-light); }
+
+.btn-av {
+  background: var(--av-green);
+  color: #fff;
+  border: none;
+}
+.btn-av:hover {
+  background: var(--av-dark);
+  color: #fff;
+}
+
+.hero {
+  min-height: 90vh;
+  padding: 60px 0;
+  background: linear-gradient(135deg, #fff 55%, var(--av-light));
+}
+.hero-image-box {
+  height: 320px;
+  border: 3px dashed var(--av-green);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--av-green);
+}
+
+.about-text {
+  max-width: 600px;
+}
+.stats {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+.stat-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px;
+  background: #fff;
+  border: 2px solid var(--av-green);
+  border-radius: 12px;
+}
+.stat-box strong {
+  font-size: 2rem;
+  color: var(--av-green);
+}
+
+.service-card {
+  border: 2px solid transparent;
+  transition: transform 0.2s, border-color 0.2s;
+}
+.service-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--av-green);
+}
+
+footer small {
+  letter-spacing: 1px;
+}
+
+@media (max-width: 576px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+  .stats {
+    flex-direction: column;
+  }
+}

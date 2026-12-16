@@ -2,9 +2,10 @@ Project: Educational Institute Landing Page.
 
 Required features:
 1. Responsive navigation bar.
-2. Hero section with welcome message.
+2. Hero section.
 3. About section.
-4. Three course cards.
-5. Registration form.
-6. Footer.
-7. Responsive layout.
+4. Three services cards.
+6. Pricing table
+7. Contact form.
+8. Footer.
+9. Responsive layout.
